@@ -1,4 +1,4 @@
-## Request/Suggestion
+## Request/Suggestion for a SoC
 
 Welcome to the SoC suggestion protocol! If you would like to suggest a SoC to be added to perfd-opt, please follow the protocol below:
 
@@ -21,5 +21,3 @@ Submit an issue with these questions answered:
 1. Send your powerhint.xml file, which contains the camera perflocks, etc. It's located in: /vendor/etc
 
 2. Send your boost framework (perfboostconfig.xml) and configuration store (perfconfigstore.xml), located in /vendor/etc/perf
-
-3. Send your thermal daemon (thermal-engine.conf and the version specific to your device), located in /vendor/etc.
